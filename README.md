@@ -47,8 +47,6 @@
     <a href="https://www.backloggd.com/u/Verzional">
         <img src="https://custom-icon-badges.demolab.com/badge/Backloggd-14151A?logo=backloggd&logoColor=white" alt="Backloggd"/>
     </a>
-    <a href="https://instagram.com/valentino.m.g">
-        <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/>
     </a>
     <a href="https://verzional.itch.io/">
         <img src="https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white" alt="Itch.io"/>
