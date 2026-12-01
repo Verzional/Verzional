@@ -41,26 +41,6 @@
 
 ---
 
-## Socials
-
-<p align="center">
-    <a href="https://www.backloggd.com/u/Verzional">
-        <img src="https://custom-icon-badges.demolab.com/badge/Backloggd-14151A?logo=backloggd&logoColor=white" alt="Backloggd"/>
-    </a>
-    </a>
-    <a href="https://verzional.itch.io/">
-        <img src="https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white" alt="Itch.io"/>
-    </a>
-    <a href="https://www.linkedin.com/in/valentinomg">
-        <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn"/>
-    </a>
-    <a href="https://www.youtube.com/@verzional">
-        <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white" alt="YouTube"/>
-    </a>
-</p>
-
----
-
 ## Stats
 
 <p align="center">
