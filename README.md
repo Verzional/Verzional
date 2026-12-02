@@ -2,7 +2,7 @@
 
 ## About Me
 
-**Full Stack / DevOps Engineer**
+**Full Stack Engineer**
 <p>Focused on clean code and performance</p>
 <p>Love diving into new tech and learning new things</p>
 
