@@ -54,15 +54,12 @@
       </g>
 
       <!-- Soft Rolling Ukiyo-e Ink Mountains -->
-      <!-- Far Mountain Wash -->
       <path d="M 0 248 C 65 210 135 232 215 204 C 290 178 355 218 465 198 L 520 380 L 0 380 Z" fill="#dcd9d0"/>
-      <!-- Mid Mountain Wash -->
       <path d="M 0 272 C 90 242 168 264 252 240 C 325 220 385 246 485 230 L 520 380 L 0 380 Z" fill="#bbb7ae"/>
 
-      <!-- Near Silhouette Ridge + Seamlessly Fused Torii Gate (Exact Same Ink Value) -->
+      <!-- Near Silhouette Ridge + Seamlessly Fused Torii Gate -->
       <g fill="#7d7a72">
         <path d="M 0 296 C 85 274 165 284 250 266 C 312 252 365 248 445 270 L 480 380 L 0 380 Z"/>
-        <!-- Torii Gate Built Directly Into the Ridge -->
         <g transform="translate(332, 224)">
           <path d="M -4 3 Q 17 -1.5 38 3 L 36 6.8 Q 17 3.5 -2 6.8 Z"/>
           <rect x="2" y="10.5" width="30" height="2.4"/>
@@ -75,20 +72,24 @@
       <!-- Valley Mist Veiling the Lower Ridge & Torii Base -->
       <rect x="0" y="236" width="460" height="72" fill="url(#mist)"/>
 
-      <!-- Drifting Ink & Crimson Wind Petals -->
+      <!-- Drifting Tilted Ink & Crimson Wind Petals -->
       <g>
-        <ellipse cx="0" cy="0" rx="5" ry="2" fill="#18181b" opacity="0.52" transform="rotate(-22)">
+        <g>
           <animateTransform attributeName="transform" type="translate" values="520 45; -20 175" dur="5.8s" repeatCount="indefinite"/>
-        </ellipse>
-        <ellipse cx="0" cy="0" rx="4.2" ry="1.8" fill="#dc2626" opacity="0.8" transform="rotate(18)">
+          <ellipse cx="0" cy="0" rx="5" ry="2" fill="#18181b" opacity="0.52" transform="rotate(-22)"/>
+        </g>
+        <g>
           <animateTransform attributeName="transform" type="translate" values="480 120; -20 265" dur="4.7s" begin="-1.4s" repeatCount="indefinite"/>
-        </ellipse>
-        <ellipse cx="0" cy="0" rx="3.5" ry="1.5" fill="#18181b" opacity="0.42" transform="rotate(-15)">
+          <ellipse cx="0" cy="0" rx="4.2" ry="1.8" fill="#dc2626" opacity="0.8" transform="rotate(18)"/>
+        </g>
+        <g>
           <animateTransform attributeName="transform" type="translate" values="430 15; 10 310" dur="6.6s" begin="-3.2s" repeatCount="indefinite"/>
-        </ellipse>
-        <ellipse cx="0" cy="0" rx="3.8" ry="1.6" fill="#dc2626" opacity="0.7" transform="rotate(26)">
+          <ellipse cx="0" cy="0" rx="3.5" ry="1.5" fill="#18181b" opacity="0.42" transform="rotate(-15)"/>
+        </g>
+        <g>
           <animateTransform attributeName="transform" type="translate" values="390 190; -20 330" dur="5.2s" begin="-2.3s" repeatCount="indefinite"/>
-        </ellipse>
+          <ellipse cx="0" cy="0" rx="3.8" ry="1.6" fill="#dc2626" opacity="0.7" transform="rotate(26)"/>
+        </g>
       </g>
 
       <!-- Chunky 16-Bit Pixel Cliff Foreground -->
@@ -229,12 +230,12 @@
     </g>
 
     <!-- ========================================================= -->
-    <!-- RIGHT WORLD: PURE STARK VOID + JAPANESE POSTER TYPOGRAPHY -->
+    <!-- RIGHT WORLD: VOID + KATANA×PIXEL WORDMARK + KATAKANA      -->
     <!-- ========================================================= -->
     <g clip-path="url(#dark-world)">
       <rect x="300" y="0" width="620" height="380" fill="#09090b"/>
 
-      <!-- Inverted Monochrome Eclipse Arc (Exact Continuation of the Sliced Sun) -->
+      <!-- Inverted Monochrome Eclipse Arc (Continuation of the Sliced Sun) -->
       <circle cx="412" cy="148" r="106" fill="none" stroke="#fafafa" stroke-width="1.4" opacity="0.28"/>
 
       <!-- Crisp 16-Bit Pixel Cross-Sparkle Stars -->
@@ -256,64 +257,116 @@
         </rect>
       </g>
 
-      <!-- TALL GEOMETRIC POSTER WORDMARK: V E R Z I O N A L -->
-      <g transform="translate(546, 150)" fill="#fafafa">
-        <!-- V -->
-        <path d="M 0 0 H 8.5 L 16 40 L 23.5 0 H 32 L 20.5 54 H 11.5 Z"/>
-        <!-- E -->
-        <path transform="translate(39, 0)" d="M 0 0 H 25 V 8 H 8 V 22.5 H 21.5 V 30.5 H 8 V 46 H 25 V 54 H 0 Z"/>
-        <!-- R -->
-        <path transform="translate(72, 0)" fill-rule="evenodd" d="M 0 0 H 17.5 C 24.5 0 28 5 28 15 C 28 23 25 27.5 19.5 29.5 L 28.5 54 H 19.5 L 11.5 30.5 H 8 V 54 H 0 Z M 8 7.5 V 23 H 16 C 19 23 20 20.5 20 15 C 20 9.5 19 7.5 16 7.5 Z"/>
-        <!-- Z -->
-        <path transform="translate(108, 0)" d="M 0 0 H 27 V 8 L 9.5 46 H 27 V 54 H 0 V 46 L 17.5 8 H 0 Z"/>
-        <!-- I -->
-        <path transform="translate(143, 0)" d="M 0 0 H 8 V 54 H 0 Z"/>
-        <!-- O -->
-        <path transform="translate(159, 0)" fill-rule="evenodd" d="M 15 0 C 25 0 30 8 30 27 C 30 46 25 54 15 54 C 5 54 0 46 0 27 C 0 8 5 0 15 0 Z M 15 7.5 C 10 7.5 8 13 8 27 C 8 41 10 46.5 15 46.5 C 20 46.5 22 41 22 27 C 22 13 20 7.5 15 7.5 Z"/>
-        <!-- N -->
-        <path transform="translate(197, 0)" d="M 0 0 H 8 L 21 37 V 0 H 29 V 54 H 21 L 8 17 V 54 H 0 Z"/>
-        <!-- A -->
-        <path transform="translate(234, 0)" fill-rule="evenodd" d="M 11.5 0 H 20.5 L 32 54 H 23.5 L 20.8 41.5 H 11.2 L 8.5 54 H 0 Z M 16 13 L 12.8 33.5 H 19.2 Z"/>
-        <!-- L -->
-        <path transform="translate(273, 0)" d="M 0 0 H 8 V 46 H 23 V 54 H 0 Z"/>
+      <!-- ======================================================= -->
+      <!-- KATANA SLASH × 16-BIT PIXEL WORDMARK: V E R Z I O N A L -->
+      <!-- 4px Pixel Grid · Bold 8px Stems · Stepped Blade Tips    -->
+      <!-- ======================================================= -->
+      <g transform="translate(554, 154) skewX(-10)" fill="#fafafa">
+        <!-- V (w=32) -->
+        <g>
+          <rect x="0" y="0" width="8" height="20"/>
+          <rect x="4" y="20" width="8" height="12"/>
+          <rect x="8" y="32" width="8" height="8"/>
+          <rect x="12" y="40" width="8" height="8"/>
+          <rect x="16" y="32" width="8" height="8"/>
+          <rect x="20" y="20" width="8" height="12"/>
+          <rect x="24" y="0" width="8" height="20"/>
+        </g>
+        <!-- E (x=38, w=24) -->
+        <g transform="translate(38, 0)">
+          <rect x="0" y="0" width="8" height="48"/>
+          <rect x="8" y="0" width="16" height="4"/><rect x="8" y="4" width="12" height="4"/>
+          <rect x="8" y="20" width="12" height="4"/><rect x="8" y="24" width="8" height="4"/>
+          <rect x="8" y="40" width="16" height="4"/><rect x="8" y="44" width="12" height="4"/>
+        </g>
+        <!-- R (x=70, w=28) -->
+        <g transform="translate(70, 0)">
+          <rect x="0" y="0" width="8" height="48"/>
+          <rect x="8" y="0" width="12" height="4"/><rect x="8" y="4" width="16" height="4"/>
+          <rect x="20" y="8" width="8" height="12"/>
+          <rect x="8" y="20" width="16" height="4"/><rect x="8" y="24" width="12" height="4"/>
+          <rect x="12" y="28" width="8" height="8"/>
+          <rect x="16" y="36" width="8" height="8"/>
+          <rect x="20" y="44" width="8" height="4"/>
+        </g>
+        <!-- Z (x=106, w=28) -->
+        <g transform="translate(106, 0)">
+          <rect x="4" y="0" width="24" height="4"/><rect x="0" y="4" width="28" height="4"/>
+          <rect x="16" y="8" width="8" height="8"/>
+          <rect x="12" y="16" width="8" height="8"/>
+          <rect x="8" y="24" width="8" height="8"/>
+          <rect x="4" y="32" width="8" height="8"/>
+          <rect x="0" y="40" width="28" height="4"/><rect x="0" y="44" width="24" height="4"/>
+        </g>
+        <!-- I (x=142, w=8) -->
+        <g transform="translate(142, 0)">
+          <rect x="4" y="0" width="4" height="4"/>
+          <rect x="0" y="4" width="8" height="40"/>
+          <rect x="0" y="44" width="4" height="4"/>
+        </g>
+        <!-- O (x=158, w=28) -->
+        <g transform="translate(158, 0)">
+          <rect x="8" y="0" width="12" height="4"/><rect x="4" y="4" width="20" height="4"/>
+          <rect x="0" y="8" width="8" height="32"/>
+          <rect x="20" y="8" width="8" height="32"/>
+          <rect x="4" y="40" width="20" height="4"/><rect x="8" y="44" width="12" height="4"/>
+        </g>
+        <!-- N (x=194, w=28) -->
+        <g transform="translate(194, 0)">
+          <rect x="0" y="0" width="8" height="48"/>
+          <rect x="8" y="8" width="4" height="12"/>
+          <rect x="12" y="16" width="4" height="16"/>
+          <rect x="16" y="28" width="4" height="12"/>
+          <rect x="20" y="0" width="8" height="48"/>
+        </g>
+        <!-- A (x=228, w=32) -->
+        <g transform="translate(228, 0)">
+          <rect x="12" y="0" width="8" height="8"/>
+          <rect x="8" y="8" width="8" height="8"/><rect x="16" y="8" width="8" height="8"/>
+          <rect x="4" y="16" width="8" height="12"/><rect x="20" y="16" width="8" height="12"/>
+          <rect x="0" y="28" width="8" height="20"/><rect x="24" y="28" width="8" height="20"/>
+          <rect x="8" y="28" width="16" height="8"/>
+        </g>
+        <!-- L (x=266, w=24) -->
+        <g transform="translate(266, 0)">
+          <rect x="0" y="0" width="8" height="48"/>
+          <rect x="8" y="40" width="16" height="4"/><rect x="8" y="44" width="12" height="4"/>
+        </g>
       </g>
 
-      <!-- Single Calm Lowercase Line Below Wordmark (Zero UI Chrome) -->
+      <!-- Single Calm Lowercase Line Below Wordmark -->
       <text x="694" y="232" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" letter-spacing="1.6" fill="#71717a">
         web · games · apps · tools
       </text>
 
-      <!-- Authentic Vertical Japanese Movie-Poster Katakana Column -->
+      <!-- Vertically Centered Japanese Katakana Column (No Red Dot) -->
       <g font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12" fill="#3f3f46" text-anchor="middle">
-        <text x="884" y="114">ヴ</text>
-        <text x="884" y="136">ェ</text>
-        <text x="884" y="158">ル</text>
-        <text x="884" y="180">ジ</text>
-        <text x="884" y="202">オ</text>
-        <text x="884" y="224">ナ</text>
-        <text x="884" y="246">ル</text>
+        <text x="884" y="128">ヴ</text>
+        <text x="884" y="150">ェ</text>
+        <text x="884" y="172">ル</text>
+        <text x="884" y="194">ジ</text>
+        <text x="884" y="216">オ</text>
+        <text x="884" y="238">ナ</text>
+        <text x="884" y="260">ル</text>
       </g>
-      <!-- Tiny Crimson Seal Dot Balancing the Left Hanko Stamp -->
-      <rect x="881" y="260" width="6" height="6" fill="#dc2626"/>
     </g>
 
     <!-- ========================================================= -->
     <!-- THE 6-BAND RAINBOW DIMENSIONAL SLASH SEAM                 -->
     <!-- ========================================================= -->
     <g>
-      <!-- Sharp Black Manga Border Edge on Paper Side -->
-      <polygon points="557,0 561,0 286,380 282,380" fill="#09090b"/>
-      <!-- 6 Crisp Rainbow Spectrum Ribbons -->
-      <polygon points="561,0 566.5,0 291.5,380 286,380" fill="#ef4444"/>
-      <polygon points="566.5,0 572,0 297,380 291.5,380" fill="#f97316"/>
-      <polygon points="572,0 577.5,0 302.5,380 297,380" fill="#facc15"/>
-      <polygon points="577.5,0 583,0 308,380 302.5,380" fill="#22c55e"/>
-      <polygon points="583,0 588.5,0 313.5,380 308,380" fill="#06b6d4"/>
-      <polygon points="588.5,0 594,0 319,380 313.5,380" fill="#a855f7"/>
-      <!-- Periodic Razor-White Katana Flash Along the Cut -->
-      <line x1="594" y1="0" x2="319" y2="380" stroke="#ffffff" stroke-width="2" opacity="0">
+        <!-- Black ink edge (overlaps cleanly under Red) -->
+        <polygon points="554,0 562,0 287,380 279,380" fill="#09090b"/>
+        <!-- 6 exact 6px bands, cascaded so zero dark seams bleed through -->
+        <polygon points="558,0 594,0 319,380 283,380" fill="#ef4444"/>
+        <polygon points="564,0 594,0 319,380 289,380" fill="#f97316"/>
+        <polygon points="570,0 594,0 319,380 295,380" fill="#facc15"/>
+        <polygon points="576,0 594,0 319,380 301,380" fill="#22c55e"/>
+        <polygon points="582,0 594,0 319,380 307,380" fill="#06b6d4"/>
+        <polygon points="588,0 594,0 319,380 313,380" fill="#a855f7"/>
+        <line x1="594" y1="0" x2="319" y2="380" stroke="#ffffff" stroke-width="2" opacity="0">
         <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.44;0.48;0.55;1" dur="4.2s" repeatCount="indefinite"/>
-      </line>
+        </line>
     </g>
   </g>
 
