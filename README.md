@@ -1,45 +1,12 @@
-<div align="center">
-
-<img src="assets/banner.svg" alt="Banner"/>
-
----
-
-## Tech Stack
-
-### Languages & Frameworks
-
 <p align="center">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" alt="TypeScript"/>
-    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white" alt="Next.js"/>
-    <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js"/>
-    <img src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB" alt="React"/>
-    <img src="https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="assets/banner.svg" alt="Verzional" width="100%" />
 </p>
 
-### Data & Persistence
-
 <p align="center">
-    <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white" alt="MongoDB"/>
-    <img src="https://img.shields.io/badge/Redis-%23DD0031.svg?logo=redis&logoColor=white" alt="Redis"/>
+  <img src="assets/stack.svg" alt="Tech Stack" width="100%" />
 </p>
 
-### Infra & Reliability
-
 <p align="center">
-    <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux"/>
-    <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff" alt="Docker"/>
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-    <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://readme-streak-verzional.vercel.app/?user=Verzional&background=09090b&border=27272a&border_radius=12&stroke=27272a&ring=dc2626&fire=ef4444&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=fafafa&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" width="50.5%" />
+  <img src="https://readme-stats-verzional.vercel.app/api?username=Verzional&show_icons=true&bg_color=09090b&border_color=27272a&border_radius=12&title_color=fafafa&text_color=a1a1aa&icon_color=dc2626&ring_color=dc2626" alt="Verzional's GitHub Stats" width="47.7%" />
 </p>
-
----
-
-## Stats
-
-<p align="center">
-    <img src="https://readme-streak-verzional.vercel.app/?user=Verzional&theme=tokyonight" alt="GitHub Streak" width="50.5%" height="200px"/>
-    <img src="https://readme-stats-verzional.vercel.app/api?username=Verzional&show_icons=true&theme=tokyonight" alt="Verzional's GitHub Stats" width="47.5%" height="200px"/>
-</p>
-
-</div>
