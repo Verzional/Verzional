@@ -1,10 +1,6 @@
 <div align="center">
 
-## About Me
-
-**Full Stack Engineer**
-<p>Focused on clean code and performance</p>
-<p>Love diving into new tech and learning new things</p>
+<img src="assets/banner.svg" alt="Banner"/>
 
 ---
 
