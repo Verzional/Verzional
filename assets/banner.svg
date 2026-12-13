@@ -1,112 +1,144 @@
-<svg viewBox="0 0 920 380" width="100%" xmlns="http://www.w3.org/2000/svg">
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 920 380"
+  width="100%"
+  role="img"
+  aria-label="Verzional — web, games, apps, tools"
+>
+  <title>Verzional</title>
+
   <defs>
-    <!-- Outer Frame (Unified rx=12) & Dimensional Slash Clips -->
-    <clipPath id="frame-clip">
+    <!-- Frame & World Clips (Frame Matched to Border Centerline) -->
+    <clipPath id="clip-frame">
       <rect x="0.5" y="0.5" width="919" height="379" rx="12"/>
     </clipPath>
-    <clipPath id="light-world">
+    <clipPath id="clip-light-world">
       <polygon points="0,0 564,0 289,380 0,380"/>
     </clipPath>
-    <clipPath id="dark-world">
+    <clipPath id="clip-dark-world">
       <polygon points="592,0 920,0 920,380 317,380"/>
     </clipPath>
 
-    <!-- Subtle Print / Paper Texture -->
+    <!-- Paper Halftone Texture -->
     <pattern id="paper-grain" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.75" fill="#09090b" fill-opacity="0.04"/>
     </pattern>
 
-    <!-- Soft Valley Mist -->
-    <linearGradient id="mist" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f4f3ee" stop-opacity="0"/>
-      <stop offset="70%" stop-color="#f4f3ee" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#f4f3ee" stop-opacity="0.95"/>
-    </linearGradient>
-
-    <!-- Woodblock Crimson Sun -->
+    <!-- Atmospheric Gradients -->
     <linearGradient id="sun-grad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#e53935"/>
       <stop offset="100%" stop-color="#b91c1c"/>
     </linearGradient>
+    <linearGradient id="valley-mist" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4f3ee" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#f4f3ee" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f4f3ee" stop-opacity="0.95"/>
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#frame-clip)">
-    <!-- ========================================================= -->
-    <!-- LEFT WORLD: WOODBLOCK MONOCHROME LANDSCAPE + PIXEL RONIN  -->
-    <!-- ========================================================= -->
-    <g clip-path="url(#light-world)">
-      <rect width="600" height="315" fill="#f4f3ee"/>
-      <rect width="600" height="315" fill="url(#paper-grain)"/>
+  <g id="canvas" clip-path="url(#clip-frame)">
+    <!-- =========================================================== -->
+    <!-- LEFT WORLD: WOODBLOCK MONOCHROME LANDSCAPE + PIXEL RONIN    -->
+    <!-- =========================================================== -->
+    <g id="light-world" clip-path="url(#clip-light-world)">
+      <!-- Archival Paper Sky (Terminates Behind Cliff) -->
+      <g id="sky">
+        <rect width="600" height="315" fill="#f4f3ee"/>
+        <rect width="600" height="315" fill="url(#paper-grain)"/>
+      </g>
 
       <!-- Giant Crimson Sun -->
-      <circle cx="412" cy="148" r="106" fill="url(#sun-grad)"/>
-      <circle cx="412" cy="148" r="106" fill="url(#paper-grain)"/>
+      <g id="crimson-sun">
+        <circle cx="412" cy="148" r="106" fill="url(#sun-grad)"/>
+        <circle cx="412" cy="148" r="106" fill="url(#paper-grain)"/>
+      </g>
 
       <!-- Distant Pixel Birds Gliding Across the Sun -->
-      <g fill="#18181b" opacity="0.65">
+      <g id="pixel-birds" fill="#18181b" opacity="0.68" shape-rendering="crispEdges">
         <g>
-          <animateTransform attributeName="transform" type="translate" values="465 112; 255 72" dur="19s" repeatCount="indefinite"/>
-          <rect x="0" y="0" width="3" height="2"/><rect x="3" y="2" width="3" height="2"/><rect x="6" y="0" width="3" height="2"/>
-          <rect x="19" y="10" width="2.4" height="1.8"/><rect x="21.4" y="11.8" width="2.4" height="1.8"/><rect x="23.8" y="10" width="2.4" height="1.8"/>
-          <rect x="11" y="-12" width="2" height="1.5"/><rect x="13" y="-10.5" width="2" height="1.5"/><rect x="15" y="-12" width="2" height="1.5"/>
+          <animateTransform
+            attributeName="transform"
+            type="translate"
+            values="465 112; 255 72"
+            dur="19s"
+            repeatCount="indefinite"
+          />
+          <rect x="0" y="0" width="3" height="2"/>
+          <rect x="3" y="2" width="3" height="2"/>
+          <rect x="6" y="0" width="3" height="2"/>
+
+          <rect x="19" y="10" width="2" height="2"/>
+          <rect x="21" y="12" width="2" height="2"/>
+          <rect x="23" y="10" width="2" height="2"/>
+
+          <rect x="11" y="-12" width="2" height="2"/>
+          <rect x="13" y="-10" width="2" height="2"/>
+          <rect x="15" y="-12" width="2" height="2"/>
         </g>
       </g>
 
-      <!-- Soft Rolling Ukiyo-e Ink Mountains -->
-      <path d="M 0 248 C 65 210 135 232 215 204 C 290 178 355 218 465 198 L 520 380 L 0 380 Z" fill="#dcd9d0"/>
-      <path d="M 0 272 C 90 242 168 264 252 240 C 325 220 385 246 485 230 L 520 380 L 0 380 Z" fill="#bbb7ae"/>
-
-      <!-- Near Silhouette Ridge + Seamlessly Fused Torii Gate -->
-      <g fill="#7d7a72">
-        <path d="M 0 296 C 85 274 165 284 250 266 C 312 252 365 248 445 270 L 480 380 L 0 380 Z"/>
-        <g transform="translate(332, 224)">
-          <path d="M -4 3 Q 17 -1.5 38 3 L 36 6.8 Q 17 3.5 -2 6.8 Z"/>
-          <rect x="2" y="10.5" width="30" height="2.4"/>
-          <rect x="15.8" y="5.5" width="2.6" height="6"/>
-          <rect x="6.5" y="5.5" width="3" height="36"/>
-          <rect x="24.5" y="5.5" width="3" height="36"/>
+      <!-- Rolling Ukiyo-e Ink Mountains & Integrated Torii Gate -->
+      <g id="mountains-and-torii">
+        <path d="M 0 248 C 65 210 135 232 215 204 C 290 178 355 218 465 198 L 520 380 L 0 380 Z" fill="#dcd9d0"/>
+        <path d="M 0 272 C 90 242 168 264 252 240 C 325 220 385 246 485 230 L 520 380 L 0 380 Z" fill="#bbb7ae"/>
+        <g fill="#7d7a72">
+          <path d="M 0 296 C 85 274 165 284 250 266 C 312 252 365 248 445 270 L 480 380 L 0 380 Z"/>
+          <g id="torii-gate" transform="translate(332, 224)">
+            <path d="M -4 3 Q 17 -1.5 38 3 L 36 6.8 Q 17 3.5 -2 6.8 Z"/>
+            <rect x="2" y="10.5" width="30" height="2.4"/>
+            <rect x="15.8" y="5.5" width="2.6" height="6"/>
+            <rect x="6.5" y="5.5" width="3" height="36"/>
+            <rect x="24.5" y="5.5" width="3" height="36"/>
+          </g>
         </g>
       </g>
 
-      <!-- Valley Mist Veiling the Lower Ridge & Torii Base -->
-      <rect x="0" y="236" width="460" height="72" fill="url(#mist)"/>
+      <!-- Valley Mist Veiling Lower Ridge & Torii Base -->
+      <rect id="valley-mist-layer" x="0" y="232" width="460" height="72" fill="url(#valley-mist)"/>
 
-      <!-- Drifting Tilted Ink & Crimson Wind Petals -->
-      <g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="520 45; -20 175" dur="5.8s" repeatCount="indefinite"/>
-          <ellipse cx="0" cy="0" rx="5" ry="2" fill="#18181b" opacity="0.52" transform="rotate(-22)"/>
+      <!-- Drifting 16-Bit Pixel Wind Petals -->
+      <g id="pixel-petals" shape-rendering="crispEdges">
+        <g fill="#18181b" opacity="0.55">
+          <animateTransform attributeName="transform" type="translate" values="510 58; -20 182" dur="6.2s" repeatCount="indefinite"/>
+          <rect x="0" y="0" width="4" height="3"/>
+          <rect x="3" y="2" width="4" height="3"/>
         </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="480 120; -20 265" dur="4.7s" begin="-1.4s" repeatCount="indefinite"/>
-          <ellipse cx="0" cy="0" rx="4.2" ry="1.8" fill="#dc2626" opacity="0.8" transform="rotate(18)"/>
+        <g fill="#dc2626" opacity="0.82">
+          <animateTransform attributeName="transform" type="translate" values="455 178; -20 282" dur="4.9s" begin="-1.6s" repeatCount="indefinite"/>
+          <rect x="0" y="2" width="4" height="3"/>
+          <rect x="3" y="0" width="4" height="3"/>
         </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="430 15; 10 310" dur="6.6s" begin="-3.2s" repeatCount="indefinite"/>
-          <ellipse cx="0" cy="0" rx="3.5" ry="1.5" fill="#18181b" opacity="0.42" transform="rotate(-15)"/>
-        </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="390 190; -20 330" dur="5.2s" begin="-2.3s" repeatCount="indefinite"/>
-          <ellipse cx="0" cy="0" rx="3.8" ry="1.6" fill="#dc2626" opacity="0.7" transform="rotate(26)"/>
+        <g fill="#18181b" opacity="0.45">
+          <animateTransform attributeName="transform" type="translate" values="350 28; 10 286" dur="7.1s" begin="-3.5s" repeatCount="indefinite"/>
+          <rect x="0" y="0" width="3" height="3"/>
+          <rect x="2" y="2" width="3" height="3"/>
         </g>
       </g>
 
-      <!-- Chunky 16-Bit Pixel Cliff (Cleanly Sealed Behind the Slash) -->
-      <g fill="#09090b">
-        <rect x="0" y="288" width="252" height="6"/>
-        <rect x="0" y="294" width="282" height="86"/>
-        <rect x="282" y="306" width="66" height="74"/>
-        <rect x="18" y="312" width="42" height="6" fill="#1c1c20"/>
-        <rect x="120" y="330" width="60" height="6" fill="#1c1c20"/>
-        <rect x="210" y="306" width="36" height="6" fill="#1c1c20"/>
-        <rect x="66" y="354" width="48" height="6" fill="#161619"/>
-        <rect x="252" y="342" width="24" height="6" fill="#1c1c20"/>
+      <!-- Single-Path 16-Bit Pixel Cliff (Zero Internal Seams) -->
+      <g id="pixel-cliff" shape-rendering="crispEdges">
+        <path d="M 0 288 H 252 V 294 H 282 V 300 H 356 V 380 H 0 Z" fill="#09090b"/>
+        <g fill="#1c1c20">
+          <rect x="18" y="312" width="42" height="6"/>
+          <rect x="120" y="330" width="60" height="6"/>
+          <rect x="210" y="306" width="36" height="6"/>
+          <rect x="66" y="354" width="48" height="6" fill="#161619"/>
+          <rect x="252" y="342" width="24" height="6"/>
+        </g>
       </g>
 
       <!-- Swaying Pixel Grass Tufts -->
-      <g fill="#09090b">
+      <g id="pixel-grass" fill="#09090b" shape-rendering="crispEdges">
         <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0; -3 0; 0 0" keyTimes="0;0.5;1" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+          <animateTransform
+            attributeName="transform"
+            type="translate"
+            values="0 0; -3 0; 0 0"
+            keyTimes="0;0.5;1"
+            calcMode="discrete"
+            dur="1.4s"
+            repeatCount="indefinite"
+          />
           <rect x="24" y="276" width="6" height="12"/>
           <rect x="18" y="270" width="6" height="6"/>
           <rect x="42" y="282" width="6" height="6"/>
@@ -116,16 +148,51 @@
         </g>
       </g>
 
-      <!-- ======================================================= -->
-      <!-- 16-BIT PIXEL RONIN + FLUTTERING SCARF + RAINBOW KATANA  -->
-      <!-- ======================================================= -->
-      <g transform="translate(96, 174)">
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" keyTimes="0;0.5;1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/>
+      <!-- 16-Bit Pixel Ronin (6px Grid, Grounded Legs + Breathing Upper) -->
+      <g id="pixel-ronin" transform="translate(96, 174)" shape-rendering="crispEdges">
+        <!-- Grounded Lower Body (Planted on Cliff y=288) -->
+        <g id="ronin-legs">
+          <rect x="24" y="84" width="48" height="6" fill="#18181b"/>
+          <rect x="18" y="84" width="24" height="24" fill="#18181b"/>
+          <rect x="54" y="84" width="24" height="24" fill="#18181b"/>
+          <rect x="18" y="108" width="24" height="6" fill="#09090b"/>
+          <rect x="54" y="108" width="24" height="6" fill="#09090b"/>
+        </g>
+
+        <!-- Breathing Upper Body -->
+        <g id="ronin-upper">
+          <animateTransform
+            attributeName="transform"
+            type="translate"
+            values="0 0; 0 3; 0 0"
+            keyTimes="0;0.5;1"
+            calcMode="discrete"
+            dur="1.3s"
+            repeatCount="indefinite"
+          />
+
+          <!-- Left Arm & Continuous Scabbard (Saya) -->
+          <g id="ronin-left-arm">
+            <rect x="18" y="42" width="6" height="12" fill="#18181b"/>
+            <rect x="12" y="48" width="6" height="18" fill="#18181b"/>
+            <rect x="12" y="66" width="6" height="6" fill="#d4d4d8"/>
+            <rect x="18" y="66" width="6" height="6" fill="#27272a"/>
+            <rect x="12" y="72" width="6" height="6" fill="#18181b"/>
+            <rect x="6" y="78" width="6" height="6" fill="#18181b"/>
+            <rect x="0" y="84" width="6" height="6" fill="#27272a"/>
+          </g>
 
           <!-- Billowing 6-Color Rainbow Scarf -->
-          <g>
-            <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 3; 0 0" keyTimes="0;0.33;0.66;1" calcMode="discrete" dur="0.8s" repeatCount="indefinite"/>
+          <g id="ronin-scarf">
+            <animateTransform
+              attributeName="transform"
+              type="translate"
+              values="0 0; 0 -3; 0 3; 0 0"
+              keyTimes="0;0.33;0.66;1"
+              calcMode="discrete"
+              dur="0.8s"
+              repeatCount="indefinite"
+            />
             <rect x="-42" y="48" width="6" height="6" fill="#a855f7"/>
             <rect x="-36" y="42" width="6" height="6" fill="#a855f7"/>
             <rect x="-30" y="42" width="6" height="6" fill="#6366f1"/>
@@ -140,114 +207,118 @@
             <rect x="12" y="36" width="12" height="6" fill="#ef4444"/>
           </g>
 
-          <!-- Wide Ronin Kasa Hat -->
-          <rect x="36" y="0" width="24" height="6" fill="#09090b"/>
-          <rect x="24" y="6" width="48" height="6" fill="#09090b"/>
-          <rect x="30" y="6" width="36" height="6" fill="#27272a"/>
-          <rect x="12" y="12" width="72" height="6" fill="#09090b"/>
-          <rect x="24" y="12" width="48" height="6" fill="#dc2626"/>
-          <rect x="6" y="18" width="84" height="6" fill="#09090b"/>
+          <!-- Kasa Straw Hat & Blinking Face -->
+          <g id="ronin-head">
+            <rect x="36" y="0" width="24" height="6" fill="#09090b"/>
+            <rect x="24" y="6" width="48" height="6" fill="#09090b"/>
+            <rect x="30" y="6" width="36" height="6" fill="#27272a"/>
+            <rect x="12" y="12" width="72" height="6" fill="#09090b"/>
+            <rect x="24" y="12" width="48" height="6" fill="#dc2626"/>
+            <rect x="6" y="18" width="84" height="6" fill="#09090b"/>
 
-          <!-- Shadowed Face + Blinking White Pixel Eyes -->
-          <rect x="30" y="24" width="36" height="12" fill="#09090b"/>
-          <g fill="#fafafa">
-            <rect x="42" y="30" width="6" height="6"/>
-            <rect x="54" y="30" width="6" height="6"/>
-            <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.92;0.95;0.98;1" calcMode="discrete" dur="4.8s" repeatCount="indefinite"/>
+            <rect x="30" y="24" width="36" height="12" fill="#09090b"/>
+            <g fill="#fafafa">
+              <rect x="42" y="30" width="6" height="6"/>
+              <rect x="54" y="30" width="6" height="6"/>
+              <animate
+                attributeName="opacity"
+                values="1;1;0;1;1"
+                keyTimes="0;0.92;0.95;0.98;1"
+                calcMode="discrete"
+                dur="4.8s"
+                repeatCount="indefinite"
+              />
+            </g>
           </g>
 
-          <!-- Scarf Collar Wrap -->
-          <rect x="24" y="36" width="48" height="6" fill="#ef4444"/>
-          <rect x="36" y="36" width="18" height="6" fill="#f97316"/>
+          <!-- Scarf Collar & Chonky Haori Torso -->
+          <g id="ronin-torso">
+            <rect x="24" y="36" width="48" height="6" fill="#ef4444"/>
+            <rect x="36" y="36" width="18" height="6" fill="#f97316"/>
+            <rect x="24" y="42" width="48" height="42" fill="#09090b"/>
+            <rect x="42" y="42" width="12" height="18" fill="#f4f3ee"/>
+            <rect x="48" y="42" width="6" height="24" fill="#09090b"/>
+            <rect x="24" y="66" width="48" height="6" fill="#3f3f46"/>
+            <rect x="42" y="66" width="12" height="6" fill="#fafafa"/>
+          </g>
 
-          <!-- Monochrome Haori Coat -->
-          <rect x="24" y="42" width="48" height="42" fill="#09090b"/>
-          <rect x="42" y="42" width="12" height="18" fill="#f4f3ee"/>
-          <rect x="48" y="42" width="6" height="24" fill="#09090b"/>
-          <rect x="66" y="48" width="12" height="12" fill="#18181b"/>
-          <rect x="24" y="66" width="48" height="6" fill="#3f3f46"/>
-          <rect x="42" y="66" width="12" height="6" fill="#fafafa"/>
+          <!-- Right Arm & 9-Segment Rainbow Katana -->
+          <g id="ronin-katana">
+            <rect x="72" y="42" width="6" height="12" fill="#18181b"/>
+            <rect x="78" y="48" width="12" height="12" fill="#18181b"/>
+            <rect x="84" y="54" width="6" height="6" fill="#3f3f46"/>
+            <rect x="90" y="48" width="6" height="6" fill="#e4e4e7"/>
+            <rect x="96" y="42" width="6" height="6" fill="#facc15"/>
 
-          <!-- BRIGHT 9-SEGMENT RAINBOW KATANA BLADE -->
-          <rect x="60" y="66" width="6" height="6" fill="#18181b"/>
-          <rect x="66" y="60" width="6" height="6" fill="#3f3f46"/>
-          <rect x="72" y="54" width="6" height="6" fill="#facc15"/>
-          <rect x="78" y="51" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="84" y="45" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="90" y="39" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="96" y="33" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="102" y="27" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="108" y="21" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="114" y="15" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="120" y="9" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="126" y="3" width="6" height="6" fill="#09090b" opacity="0.28"/>
-          <rect x="78" y="48" width="6" height="6" fill="#ef4444"/>
-          <rect x="84" y="42" width="6" height="6" fill="#f97316"/>
-          <rect x="90" y="36" width="6" height="6" fill="#facc15"/>
-          <rect x="96" y="30" width="6" height="6" fill="#a3e635"/>
-          <rect x="102" y="24" width="6" height="6" fill="#22c55e"/>
-          <rect x="108" y="18" width="6" height="6" fill="#06b6d4"/>
-          <rect x="114" y="12" width="6" height="6" fill="#3b82f6"/>
-          <rect x="120" y="6" width="6" height="6" fill="#8b5cf6"/>
-          <rect x="126" y="0" width="6" height="6" fill="#ec4899"/>
-          <rect x="78" y="48" width="3" height="3" fill="#ffffff" opacity="0.72"/>
-          <rect x="90" y="36" width="3" height="3" fill="#ffffff" opacity="0.72"/>
-          <rect x="102" y="24" width="3" height="3" fill="#ffffff" opacity="0.72"/>
-          <rect x="114" y="12" width="3" height="3" fill="#ffffff" opacity="0.82"/>
-          <rect x="126" y="0" width="3" height="3" fill="#ffffff" opacity="0.92"/>
+            <!-- Rainbow Blade -->
+            <rect x="102" y="36" width="6" height="6" fill="#ef4444"/>
+            <rect x="108" y="30" width="6" height="6" fill="#f97316"/>
+            <rect x="114" y="24" width="6" height="6" fill="#facc15"/>
+            <rect x="120" y="18" width="6" height="6" fill="#a3e635"/>
+            <rect x="126" y="12" width="6" height="6" fill="#22c55e"/>
+            <rect x="132" y="6" width="6" height="6" fill="#06b6d4"/>
+            <rect x="138" y="0" width="6" height="6" fill="#3b82f6"/>
+            <rect x="144" y="-6" width="6" height="6" fill="#8b5cf6"/>
+            <rect x="150" y="-12" width="6" height="6" fill="#ec4899"/>
 
-          <!-- Animated White 16-Bit Glint Running Up the Blade -->
-          <rect x="78" y="48" width="6" height="6" fill="#ffffff" opacity="0">
-            <animate attributeName="x" values="78;84;90;96;102;108;114;120;126;126" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;1" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
-            <animate attributeName="y" values="48;42;36;30;24;18;12;6;0;0" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;1" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
-            <animate attributeName="opacity" values="0.95;0.95;0.95;0.95;0.95;0.95;0.95;0.95;0.95;0" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;0.37" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
-          </rect>
+            <!-- Animated 16-Bit Glint Sweeping Up Blade -->
+            <rect x="102" y="36" width="6" height="6" fill="#ffffff" opacity="0">
+              <animate attributeName="x" values="102;108;114;120;126;132;138;144;150;150" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;0.36" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
+              <animate attributeName="y" values="36;30;24;18;12;6;0;-6;-12;-12" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;0.36" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0.95;0.95;0.95;0.95;0.95;0.95;0.95;0.95;0.95;0" keyTimes="0;0.04;0.08;0.12;0.16;0.20;0.24;0.28;0.32;0.36" calcMode="discrete" dur="2.6s" repeatCount="indefinite"/>
+            </rect>
 
-          <!-- Floating Pixel Sparks Off the Blade Tip -->
-          <rect x="136" y="-8" width="4" height="4" fill="#ec4899">
-            <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/>
-          </rect>
-          <rect x="142" y="4" width="3" height="3" fill="#06b6d4">
-            <animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="-0.7s" repeatCount="indefinite"/>
-          </rect>
-
-          <!-- Wide Hakama Stance -->
-          <rect x="18" y="84" width="24" height="24" fill="#18181b"/>
-          <rect x="54" y="84" width="24" height="24" fill="#18181b"/>
-          <rect x="18" y="108" width="24" height="6" fill="#09090b"/>
-          <rect x="54" y="108" width="24" height="6" fill="#09090b"/>
+            <!-- Tip Sparks -->
+            <rect x="160" y="-20" width="4" height="4" fill="#ec4899">
+              <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/>
+            </rect>
+            <rect x="166" y="-8" width="3" height="3" fill="#06b6d4">
+              <animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="-0.7s" repeatCount="indefinite"/>
+            </rect>
+          </g>
         </g>
       </g>
 
       <!-- Woodblock Vermilion Hanko Stamp (遊 = Play / Wander) -->
-      <g transform="translate(26, 26) rotate(-3)">
+      <g id="hanko-stamp" transform="translate(26, 26) rotate(-3)">
         <rect x="0" y="0" width="36" height="36" rx="4" fill="none" stroke="#dc2626" stroke-width="2.2"/>
         <rect x="3.5" y="3.5" width="29" height="29" rx="2" fill="none" stroke="#dc2626" stroke-width="0.9"/>
-        <text x="18" y="25.5" text-anchor="middle" font-family="'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif" font-size="21" font-weight="700" fill="#dc2626">遊</text>
+        <text
+          x="18"
+          y="25.5"
+          text-anchor="middle"
+          font-family="'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif"
+          font-size="21"
+          font-weight="700"
+          fill="#dc2626"
+        >遊</text>
       </g>
     </g>
 
-    <!-- ========================================================= -->
-    <!-- RIGHT WORLD: VOID + KATANA×PIXEL WORDMARK + KATAKANA      -->
-    <!-- ========================================================= -->
-    <g clip-path="url(#dark-world)">
+    <!-- =========================================================== -->
+    <!-- RIGHT WORLD: VOID + KATANA×PIXEL WORDMARK + KATAKANA        -->
+    <!-- =========================================================== -->
+    <g id="dark-world" clip-path="url(#clip-dark-world)">
       <rect x="300" y="0" width="620" height="380" fill="#09090b"/>
 
-      <!-- Inverted Monochrome Eclipse Arc -->
-      <circle cx="412" cy="148" r="106" fill="none" stroke="#fafafa" stroke-width="1.4" opacity="0.28"/>
+      <!-- Inverted Monochrome Eclipse Arc (Continuation of Sliced Sun) -->
+      <circle id="eclipse-arc" cx="412" cy="148" r="106" fill="none" stroke="#fafafa" stroke-width="1.4" opacity="0.28"/>
 
-      <!-- Crisp 16-Bit Pixel Cross-Sparkle Stars -->
-      <g fill="#fafafa">
-        <g transform="translate(626, 62)">
-          <rect x="3" y="0" width="3" height="9"/><rect x="0" y="3" width="9" height="3"/>
+      <!-- Twinkling 16-Bit Pixel Stars -->
+      <g id="pixel-stars" shape-rendering="crispEdges">
+        <g transform="translate(626, 62)" fill="#fafafa">
+          <rect x="3" y="0" width="3" height="9"/>
+          <rect x="0" y="3" width="9" height="3"/>
           <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/>
         </g>
         <g transform="translate(812, 76)" fill="#a1a1aa">
-          <rect x="2" y="0" width="2" height="6"/><rect x="0" y="2" width="6" height="2"/>
+          <rect x="2" y="0" width="2" height="6"/>
+          <rect x="0" y="2" width="6" height="2"/>
           <animate attributeName="opacity" values="0.15;0.75;0.15" dur="3.8s" begin="-1.2s" repeatCount="indefinite"/>
         </g>
         <g transform="translate(528, 314)" fill="#fafafa">
-          <rect x="2" y="0" width="2" height="6"/><rect x="0" y="2" width="6" height="2"/>
+          <rect x="2" y="0" width="2" height="6"/>
+          <rect x="0" y="2" width="6" height="2"/>
           <animate attributeName="opacity" values="0.18;0.85;0.18" dur="2.7s" begin="-0.6s" repeatCount="indefinite"/>
         </g>
         <rect x="742" y="308" width="3" height="3" fill="#52525b">
@@ -255,10 +326,8 @@
         </rect>
       </g>
 
-      <!-- ======================================================= -->
-      <!-- KATANA SLASH × 16-BIT PIXEL WORDMARK (Optically Centered)-->
-      <!-- ======================================================= -->
-      <g transform="translate(562, 154) skewX(-10)" fill="#fafafa">
+      <!-- Katana Slash × 16-Bit Pixel Wordmark: VERZIONAL -->
+      <g id="wordmark-verzional" transform="translate(561, 154) skewX(-10)" fill="#fafafa">
         <!-- V -->
         <g>
           <rect x="0" y="0" width="8" height="20"/>
@@ -272,28 +341,35 @@
         <!-- E -->
         <g transform="translate(38, 0)">
           <rect x="0" y="0" width="8" height="48"/>
-          <rect x="8" y="0" width="16" height="4"/><rect x="8" y="4" width="12" height="4"/>
-          <rect x="8" y="20" width="12" height="4"/><rect x="8" y="24" width="8" height="4"/>
-          <rect x="8" y="40" width="16" height="4"/><rect x="8" y="44" width="12" height="4"/>
+          <rect x="8" y="0" width="16" height="4"/>
+          <rect x="8" y="4" width="12" height="4"/>
+          <rect x="8" y="20" width="12" height="4"/>
+          <rect x="8" y="24" width="8" height="4"/>
+          <rect x="8" y="40" width="16" height="4"/>
+          <rect x="8" y="44" width="12" height="4"/>
         </g>
         <!-- R -->
         <g transform="translate(70, 0)">
           <rect x="0" y="0" width="8" height="48"/>
-          <rect x="8" y="0" width="12" height="4"/><rect x="8" y="4" width="16" height="4"/>
+          <rect x="8" y="0" width="12" height="4"/>
+          <rect x="8" y="4" width="16" height="4"/>
           <rect x="20" y="8" width="8" height="12"/>
-          <rect x="8" y="20" width="16" height="4"/><rect x="8" y="24" width="12" height="4"/>
+          <rect x="8" y="20" width="16" height="4"/>
+          <rect x="8" y="24" width="12" height="4"/>
           <rect x="12" y="28" width="8" height="8"/>
-          <rect x="16" y="36" width="8" height="8"/>
-          <rect x="20" y="44" width="8" height="4"/>
+          <rect x="16" y="34" width="8" height="8"/>
+          <rect x="20" y="40" width="8" height="8"/>
         </g>
         <!-- Z -->
         <g transform="translate(106, 0)">
-          <rect x="4" y="0" width="24" height="4"/><rect x="0" y="4" width="28" height="4"/>
+          <rect x="4" y="0" width="24" height="4"/>
+          <rect x="0" y="4" width="28" height="4"/>
           <rect x="16" y="8" width="8" height="8"/>
           <rect x="12" y="16" width="8" height="8"/>
           <rect x="8" y="24" width="8" height="8"/>
           <rect x="4" y="32" width="8" height="8"/>
-          <rect x="0" y="40" width="28" height="4"/><rect x="0" y="44" width="24" height="4"/>
+          <rect x="0" y="40" width="28" height="4"/>
+          <rect x="0" y="44" width="24" height="4"/>
         </g>
         <!-- I -->
         <g transform="translate(142, 0)">
@@ -303,12 +379,14 @@
         </g>
         <!-- O -->
         <g transform="translate(158, 0)">
-          <rect x="8" y="0" width="12" height="4"/><rect x="4" y="4" width="20" height="4"/>
+          <rect x="8" y="0" width="12" height="4"/>
+          <rect x="4" y="4" width="20" height="4"/>
           <rect x="0" y="8" width="8" height="32"/>
           <rect x="20" y="8" width="8" height="32"/>
-          <rect x="4" y="40" width="20" height="4"/><rect x="8" y="44" width="12" height="4"/>
+          <rect x="4" y="40" width="20" height="4"/>
+          <rect x="8" y="44" width="12" height="4"/>
         </g>
-        <!-- N (Thickened 8px Diagonal Matching V/Z/A Weight) -->
+        <!-- N -->
         <g transform="translate(194, 0)">
           <rect x="0" y="0" width="8" height="48"/>
           <rect x="4" y="4" width="8" height="12"/>
@@ -318,27 +396,44 @@
           <rect x="20" y="0" width="8" height="48"/>
         </g>
         <!-- A -->
-        <g transform="translate(228, 0)">
+        <g transform="translate(230, 0)">
           <rect x="12" y="0" width="8" height="8"/>
-          <rect x="8" y="8" width="8" height="8"/><rect x="16" y="8" width="8" height="8"/>
-          <rect x="4" y="16" width="8" height="12"/><rect x="20" y="16" width="8" height="12"/>
-          <rect x="0" y="28" width="8" height="20"/><rect x="24" y="28" width="8" height="20"/>
+          <rect x="8" y="8" width="8" height="8"/>
+          <rect x="16" y="8" width="8" height="8"/>
+          <rect x="4" y="16" width="8" height="12"/>
+          <rect x="20" y="16" width="8" height="12"/>
+          <rect x="0" y="28" width="8" height="20"/>
+          <rect x="24" y="28" width="8" height="20"/>
           <rect x="8" y="28" width="16" height="8"/>
         </g>
         <!-- L -->
-        <g transform="translate(266, 0)">
+        <g transform="translate(268, 0)">
           <rect x="0" y="0" width="8" height="48"/>
-          <rect x="8" y="40" width="16" height="4"/><rect x="8" y="44" width="12" height="4"/>
+          <rect x="8" y="40" width="16" height="4"/>
+          <rect x="8" y="44" width="12" height="4"/>
         </g>
       </g>
 
-      <!-- Subtitle Optically Centered Under Wordmark -->
-      <text x="702" y="232" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" letter-spacing="1.6" fill="#71717a">
-        web · games · apps · tools
-      </text>
+      <!-- Domain Subtitle -->
+      <text
+        id="subtitle"
+        x="702"
+        y="232"
+        text-anchor="middle"
+        font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace"
+        font-size="11.5"
+        letter-spacing="1.6"
+        fill="#71717a"
+      >web · games · apps · tools</text>
 
-      <!-- Vertically Centered Japanese Katakana Column -->
-      <g font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12" fill="#3f3f46" text-anchor="middle">
+      <!-- Vertically Centered Japanese Katakana (Verzional) -->
+      <g
+        id="katakana-column"
+        font-family="'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif"
+        font-size="12"
+        fill="#3f3f46"
+        text-anchor="middle"
+      >
         <text x="884" y="128">ヴ</text>
         <text x="884" y="150">ェ</text>
         <text x="884" y="172">ル</text>
@@ -349,10 +444,10 @@
       </g>
     </g>
 
-    <!-- ========================================================= -->
-    <!-- THE 6-BAND RAINBOW DIMENSIONAL SLASH SEAM                 -->
-    <!-- ========================================================= -->
-    <g>
+    <!-- =========================================================== -->
+    <!-- 6-BAND RAINBOW DIMENSIONAL SLASH (CASCADED, SEAM-FREE)      -->
+    <!-- =========================================================== -->
+    <g id="rainbow-slash">
       <polygon points="556,0 562,0 287,380 281,380" fill="#09090b"/>
       <polygon points="558,0 594,0 319,380 283,380" fill="#ef4444"/>
       <polygon points="564,0 594,0 319,380 289,380" fill="#f97316"/>
@@ -360,12 +455,9 @@
       <polygon points="576,0 594,0 319,380 301,380" fill="#22c55e"/>
       <polygon points="582,0 594,0 319,380 307,380" fill="#06b6d4"/>
       <polygon points="588,0 594,0 319,380 313,380" fill="#a855f7"/>
-      <line x1="594" y1="0" x2="319" y2="380" stroke="#ffffff" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.44;0.48;0.55;1" dur="4.2s" repeatCount="indefinite"/>
-      </line>
     </g>
   </g>
 
-  <!-- Crisp Outer Border (Unified rx=12) -->
-  <rect x="0.5" y="0.5" width="919" height="379" rx="12" fill="none" stroke="#27272a" stroke-width="1"/>
+  <!-- Crisp Outer Border -->
+  <rect id="outer-border" x="0.5" y="0.5" width="919" height="379" rx="12" fill="none" stroke="#27272a" stroke-width="1"/>
 </svg>
