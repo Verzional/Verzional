@@ -9,86 +9,94 @@
 
   <g font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace">
     <!-- =========================================================== -->
-    <!-- CARD 1: LANGUAGES & FRAMEWORKS (x: 0..354, pad: 26px)       -->
+    <!-- CARD 1: LANGUAGES & FRAMEWORKS (x: 0..336, pad: 24px)       -->
     <!-- =========================================================== -->
     <g id="card-languages">
-      <rect x="0.5" y="0.5" width="353" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
-      <text x="26" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">languages &amp; frameworks</text>
+      <rect x="0.5" y="0.5" width="335" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+      <text x="24" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">languages &amp; frameworks</text>
 
-      <!-- Row 1 (y: 46..74, gap: 8px) -->
+      <!-- Row 1: languages & runtime (y: 46..74, gap: 8px) -->
       <g font-size="12" fill="#fafafa">
-        <rect x="26" y="46" width="110" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="38" y="58" width="4" height="4" fill="#3178C6" shape-rendering="crispEdges"/>
-        <text x="50" y="64">TypeScript</text>
+        <rect x="24" y="46" width="110" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="36" y="58" width="4" height="4" fill="#3178C6" shape-rendering="crispEdges"/>
+        <text x="48" y="64">TypeScript</text>
 
-        <rect x="144" y="46" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="156" y="58" width="4" height="4" fill="#fafafa" shape-rendering="crispEdges"/>
-        <text x="168" y="64">Next.js</text>
+        <rect x="142" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="154" y="58" width="4" height="4" fill="#F05138" shape-rendering="crispEdges"/>
+        <text x="166" y="64">Swift</text>
 
-        <rect x="240" y="46" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="252" y="58" width="4" height="4" fill="#5FA04E" shape-rendering="crispEdges"/>
-        <text x="264" y="64">Node.js</text>
+        <rect x="224" y="46" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="236" y="58" width="4" height="4" fill="#5FA04E" shape-rendering="crispEdges"/>
+        <text x="248" y="64">Node.js</text>
 
-        <!-- Row 2 (y: 82..110, gap: 8px) -->
-        <rect x="26" y="82" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="38" y="94" width="4" height="4" fill="#61DAFB" shape-rendering="crispEdges"/>
-        <text x="50" y="100">React</text>
+        <!-- Row 2: frameworks (y: 82..110, gap: 8px) -->
+        <rect x="24" y="82" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="36" y="94" width="4" height="4" fill="#61DAFB" shape-rendering="crispEdges"/>
+        <text x="48" y="100">React</text>
 
-        <rect x="108" y="82" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="120" y="94" width="4" height="4" fill="#FF2D20" shape-rendering="crispEdges"/>
-        <text x="132" y="100">Laravel</text>
+        <rect x="106" y="82" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="118" y="94" width="4" height="4" fill="#fafafa" shape-rendering="crispEdges"/>
+        <text x="130" y="100">Next.js</text>
+
+        <rect x="202" y="82" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="214" y="94" width="4" height="4" fill="#FF2D20" shape-rendering="crispEdges"/>
+        <text x="226" y="100">Laravel</text>
       </g>
     </g>
 
     <!-- =========================================================== -->
-    <!-- CARD 2: DATA & PERSISTENCE (x: 366..610, pad: 26px)         -->
+    <!-- CARD 2: DATA & PERSISTENCE (x: 348..602, pad: 24px)         -->
     <!-- =========================================================== -->
     <g id="card-data">
-      <rect x="366.5" y="0.5" width="243" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
-      <text x="392" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">data &amp; persistence</text>
+      <rect x="348.5" y="0.5" width="253" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+      <text x="372" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">data &amp; persistence</text>
 
-      <!-- Row 1 -->
+      <!-- Row 1: primary databases -->
       <g font-size="12" fill="#fafafa">
-        <rect x="392" y="46" width="110" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="404" y="58" width="4" height="4" fill="#60A5FA" shape-rendering="crispEdges"/>
-        <text x="416" y="64">PostgreSQL</text>
+        <rect x="372" y="46" width="110" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="384" y="58" width="4" height="4" fill="#60A5FA" shape-rendering="crispEdges"/>
+        <text x="396" y="64">PostgreSQL</text>
 
-        <rect x="510" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="522" y="58" width="4" height="4" fill="#EF4444" shape-rendering="crispEdges"/>
-        <text x="534" y="64">Redis</text>
+        <rect x="490" y="46" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="502" y="58" width="4" height="4" fill="#47A248" shape-rendering="crispEdges"/>
+        <text x="514" y="64">MongoDB</text>
 
-        <!-- Row 2 -->
-        <rect x="392" y="82" width="88" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="404" y="94" width="4" height="4" fill="#47A248" shape-rendering="crispEdges"/>
-        <text x="416" y="100">MongoDB</text>
+        <!-- Row 2: cache / in-memory -->
+        <rect x="372" y="82" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="384" y="94" width="4" height="4" fill="#EF4444" shape-rendering="crispEdges"/>
+        <text x="396" y="100">Redis</text>
       </g>
     </g>
 
     <!-- =========================================================== -->
-    <!-- CARD 3: INFRA & RELIABILITY (x: 622..920, pad: 26px)        -->
+    <!-- CARD 3: INFRA & RELIABILITY (x: 614..920, pad: 24px)        -->
     <!-- =========================================================== -->
     <g id="card-infra">
-      <rect x="622.5" y="0.5" width="297" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
-      <text x="648" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">infra &amp; reliability</text>
+      <rect x="614.5" y="0.5" width="305" height="131" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+      <text x="638" y="31" font-size="11" letter-spacing="0.8" fill="#a1a1aa">infra &amp; reliability</text>
 
-      <!-- Row 1 -->
+      <!-- Row 1: OS, container, edge -->
       <g font-size="12" fill="#fafafa">
-        <rect x="648" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="660" y="58" width="4" height="4" fill="#FCC624" shape-rendering="crispEdges"/>
-        <text x="672" y="64">Linux</text>
+        <rect x="638" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="650" y="58" width="4" height="4" fill="#FCC624" shape-rendering="crispEdges"/>
+        <text x="662" y="64">Linux</text>
 
-        <rect x="730" y="46" width="82" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="742" y="58" width="4" height="4" fill="#2496ED" shape-rendering="crispEdges"/>
-        <text x="754" y="64">Docker</text>
+        <rect x="720" y="46" width="82" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="732" y="58" width="4" height="4" fill="#2496ED" shape-rendering="crispEdges"/>
+        <text x="744" y="64">Docker</text>
 
-        <rect x="820" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="832" y="58" width="4" height="4" fill="#22C55E" shape-rendering="crispEdges"/>
-        <text x="844" y="64">Nginx</text>
+        <rect x="810" y="46" width="74" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="822" y="58" width="4" height="4" fill="#22C55E" shape-rendering="crispEdges"/>
+        <text x="834" y="64">Nginx</text>
 
-        <!-- Row 2 -->
-        <rect x="648" y="82" width="140" height="28" rx="6" fill="#141417" stroke="#27272a"/>
-        <rect x="660" y="94" width="4" height="4" fill="#2088FF" shape-rendering="crispEdges"/>
-        <text x="672" y="100">GitHub Actions</text>
+        <!-- Row 2: orchestration & CI/CD -->
+        <rect x="638" y="82" width="110" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="650" y="94" width="4" height="4" fill="#326CE5" shape-rendering="crispEdges"/>
+        <text x="662" y="100">Kubernetes</text>
+
+        <rect x="756" y="82" width="140" height="28" rx="6" fill="#141417" stroke="#27272a"/>
+        <rect x="768" y="94" width="4" height="4" fill="#2088FF" shape-rendering="crispEdges"/>
+        <text x="780" y="100">GitHub Actions</text>
       </g>
     </g>
   </g>
